@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../product/camera2.css">
+</head>
+<body>
+    <header class="header">
+        <div class="flex">
+            <a href="#" class="logo">PHOTO STUDIO.&#128247;</a>
+            <nav class="navbar">
+              <a href="home.html">Home</a>
+                <a id="signupToLogout" href="register.html">Sign up</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrapper">
+        <video autoplay muted loop class="background-video">
+            <source src="../video/123.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="box-body">
+            <div class="box-form">
+                <header class="form-header">Log in</header>
+                <div id="error-message" class="error-message"></div>
+                <form id="loginForm" action="../php/login.php" method="POST">
+                    <div class="input-box">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username" ">
+                        <div class="error"></div>
+                    </div>
+                    
+                    <div class="input-box">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password">
+                        <img id="togglePassword1" src="" style="cursor: pointer; width: 20px; position: relative; bottom: 27px; left: 308px;" 
+                        class="fas1" onclick="togglePasswordVisibility1('password')">
+                        <div class="error-password"><i class='bx bx-error-alt'></i></div>
+                    </div>
+                    
+                    <div class="btn-create-account-container">
+                        <button type="submit" name="submit" class="btn-create-account" id="login-button">Login</button>
+                    </div>
+                    
+                    <p id="forgot-password" style="margin: 0; display: none; font-size: 13px;">
+                        Forgot your password? <a href="reset-password.php" style="color: rgb(0, 81, 255);">Click here.</a>
+                    </p>
+                </form>
+            </div>
+
+            <div class="already-account">
+                <p>Don't have Account? <a id="registerLink" href="register.html">Click to Register</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 PHOTO STUDIO.. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../javascript/login.js"></script>
+</body>
+</html>

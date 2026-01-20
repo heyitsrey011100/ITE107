@@ -1,0 +1,259 @@
+/* Font and Base Settings */
+
+
+
+*{
+  font-family: 'Rubik', sans-serif;
+  margin:0; padding:0;
+  box-sizing: border-box;
+  outline: none; border:none;
+ 
+}
+html{
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+}
+
+
+body {
+  background-size: cover;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  height: 100%;
+  width: 100%;
+}
+
+
+.header{
+top:0; left:0; right:0;
+background-color: #000000;
+z-index: 1000;
+box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+border-bottom: 1px solid rgb(0, 12, 242);
+
+}
+
+.header .flex{
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding:1.5rem 2rem;
+  max-width: 1200px;
+  position: relative;
+  
+}
+
+.header .flex .logo{
+font-size: 2.5rem;
+font-weight: 700;
+letter-spacing: 2px;
+color:rgb(0, 4, 255);
+text-decoration: none;
+}
+.navbar a{
+font-size: 2rem;
+font-weight: 500;
+color: rgb(248, 248, 248);
+margin-left: 5rem;
+text-decoration: none;
+
+}
+.navbar a:hover{
+  color: rgb(192, 110, 63);  
+}
+
+
+/* Center Wrapper */
+.wrapper {
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+padding: 2rem;
+background-image: url(../images/img.jpg);
+background-size: cover;
+background-position: center;
+}
+
+/* Form Container */
+.box-body {
+background: #fff;
+padding: 2rem;
+width: 100%;
+max-width: 1100px;
+border: 2px solid #333;
+border-radius: 8px;
+box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Header */
+.form-header {
+font-size: 2rem;
+font-weight: bold;
+border-bottom: 2px solid #205d1c;
+margin-bottom: 1.5rem;
+padding-bottom: 0.5rem;
+}
+
+/* Column Layout */
+.column {
+display: flex;
+flex-wrap: wrap;
+gap: 1.5rem;
+}
+
+.column .input-box {
+flex: 1;
+min-width: 250px;
+margin-bottom: 1rem;
+}
+
+.input-box label {
+font-size: 1.4rem;
+font-weight: bold;
+margin-bottom: 0.3rem;
+display: block;
+color: #333;
+}
+
+.input-box input,
+.input-box select {
+width: 100%;
+height: 3.5rem;
+padding: 0.5rem 1rem;
+border: 2px solid #ccc;
+border-radius: 5px;
+font-size: 1.4rem;
+transition: border 0.3s;
+}
+
+.input-box input:focus,
+.input-box select:focus {
+border-color: #43a047;
+box-shadow: 0 0 5px rgba(67, 160, 71, 0.5);
+}
+
+.input-box input:focus, .input-box select:focus {
+    outline: 0;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.2);
+}
+.input-box.error input,.input-box.error select{
+  border-color: #ff3860;
+}
+
+
+.input-box.success input,.input-box.success select{
+  border-color: #09c372;
+}
+.input-box .error{
+  color: #ff3860;
+  font-size: 12px;
+}
+
+
+/* Optional Text Style */
+label p {
+color: rgb(214, 51, 51);
+font-size: 1.2rem;
+display: inline;
+}
+
+/* Password strength meter */
+.strength-meter {
+  height: 8px;
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 5px;
+  margin-top: 10px;
+  transition: background-color 0.5s;
+}
+
+/* Different strength colors */
+.strength-weak {
+  background-color: red;
+}
+
+.strength-medium {
+  background-color: orange;
+}
+
+.strength-strong {
+  background-color: green;
+}
+
+.strength-superstrong {
+  background-color: darkgreen;
+}
+
+.strength-text {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Submit Button */
+.btn-create-account-container {
+text-align: center;
+margin-top: 2rem;
+}
+
+.btn-create-account {
+background-color: #205d1c;
+color: white;
+font-size: 1.6rem;
+font-weight: bold;
+padding: 1rem 3rem;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.btn-create-account:hover {
+background-color: #43a047;
+}
+
+/* Footer */
+.footer-container {
+background-color: #333;
+color: #fff;
+text-align: center;
+padding: 1rem;
+margin-top: 3rem;
+}
+
+.footer-bottom p {
+font-size: 1.2rem;
+margin: 0;
+}
+
+.already-account {
+text-align: center;
+margin-top: 1rem;
+}
+
+.already-account a {
+color: #007bff;
+text-decoration: none;
+}
+
+.already-account a:hover {
+text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.column {
+    flex-direction: column;
+}
+}
+
+
+
+
+
+

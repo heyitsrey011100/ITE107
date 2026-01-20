@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&display=swap');
+
+*{
+    font-family: 'Rubik', sans-serif;
+    margin:0; padding:0;
+    box-sizing: border-box;
+    outline: none; border:none;
+    text-decoration: none;
+   
+ }
+ html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6.5rem;
+ }
+ 
+ body{
+    background: #020202;
+ }
+ 
+ section{
+    padding:3rem 2rem;
+ }
+
+ .header{
+    position: sticky;
+    top:0; left:0; right:0;
+    background-color: #000000;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    border-bottom: 1px solid rgb(17, 1, 245);
+
+ }
+ 
+ .header .flex{
+    margin: 0 auto;  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:1.5rem 2rem;
+    max-width: 1200px;
+    position: relative;
+ }
+ 
+ .header .flex .logo{
+    
+    font-size: 2.5rem;
+    font-weight: 1000;
+    letter-spacing: 2px;
+    color:rgb(31, 0, 235);
+ }
+ 
+ .header .flex .navbar ul{
+    list-style: none;
+ }
+ 
+ .header .flex .navbar ul li{
+    float: left;
+    position: relative;
+ }
+ 
+ .header .flex .navbar ul li a{
+    font-size: 2rem;
+    padding:1rem 1.5rem;
+    display: block;
+    color:rgb(246, 246, 246);
+    text-transform: capitalize;
+ }
+ 
+ .header .flex .navbar ul li a:hover{
+    background-color: rgb(0, 106, 255);
+    color:whitesmoke;
+    border-radius: 5px;
+ }
+ 
+ .header .flex .navbar ul li ul{
+    position: absolute;
+    left:0;
+    width: 11rem;
+    background-color: #000000;
+    animation: fadeIn .2s linear;
+    border-radius: 5px;
+    display: none;
+ }
+ 
+ .header .flex .navbar ul li ul li{
+    width: 100%;
+ }
+ 
+ .header .flex .navbar ul li:hover ul{
+    display: inline-block;
+ }
+
+.home{
+    min-height: 60vh;
+    background: url(../images/img.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home .content{
+    text-align: center;
+}
+
+.home .content h3{
+    text-transform: uppercase;
+    color: rgb(255, 255, 255);
+    font-size: 5.5rem;
+}
+
+.home .content p{
+    max-width: 60rem;
+    margin: 1rem auto;
+    line-height: 2;
+    font-size: 1.7rem;
+    color: rgb(254, 255, 253);
+}
+
+  /* body */
+  .products .title{
+    text-align: center;
+    margin-bottom: 2rem;
+    color:rgb(255, 255, 255);
+    text-transform: uppercase;
+    font-size: 4rem;
+ }
+
+
+
+.products .box-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-right: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,26rem);
+    gap: 1.5rem;
+    align-items: flex-start;
+    justify-content: left;
+  
+   
+    
+}
+
+.products .box-container .box{
+    background-color: rgb(5, 34, 197);
+    border: #f8fffb;
+    box-shadow:0 .5rem 1rem rgba(0,0,0,.1) ;
+    border-radius: .5rem;
+    padding: 2rem 2rem;
+    text-align: center;
+    position: relative;
+    border: solid rgb(255, 255, 255);
+}
+.products .box-container .box .image{
+    height: 20rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.products .box-container .box .price{
+    position: absolute;
+    top: 1rem;
+    border-radius: .5rem;
+}
+
+.products .box-container .box .price{
+    font-size: 2rem;
+    padding: 1rem;
+    background-color: green;
+    color: white;
+    left: 1rem;
+
+}
+
+
+
+
+.products .box-container .box .fa-eye:hover{
+    background-color: white;
+    color: black;
+}
+
+.products .box-container .box .name{
+    margin: 1rem;
+    font-size: 2rem;
+    color: rgb(246, 239, 239);
+}
+
+.products .box-container .box .qty{
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    font-size: 1.8rem;
+    color: black;
+    border: 1px solid black;
+    border-radius: .5rem;
+    margin:.5rem 0;
+}
+
+.products .box-container .box .btn,
+.products .box-container .box .option-btn{
+    width: 100%;
+}
+
+.more-btn{
+    margin-top: 2rem;
+    text-align: center;
+ }
+ .option-btn{
+    border: 100px soldi black;
+    font-size: 2rem;
+ }
+
+
+
+
+
